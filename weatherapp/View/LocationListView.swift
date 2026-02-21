@@ -6,11 +6,6 @@
 //
 
 
-//
-//  MainTabView.swift
-//  weatherapp
-//
-
 import SwiftUI
 
 struct LocationListView: View {
